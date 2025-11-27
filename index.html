@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>iPhone Showcase</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      background: linear-gradient(to bottom, #f9f9f9, #e9ecef);
+      color: #333;
+      margin: 20px;
+      overflow-x: hidden;
+    }
+    h1 {
+      color: #111;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 40px;
+    }
+    p {
+      width: 80%;
+      margin: 10px auto 20px;
+      line-height: 1.6;
+      font-size: 17px;
+    }
+
+    /* initial state for reveal items */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.9s ease;
+    }
+    .visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      max-width: 100%;
+      height: auto;
+    }
+    img:hover { transform: scale(1.06); }
+
+    a.button {
+      display: inline-block;
+      margin: 15px;
+      padding: 10px 20px;
+      background-color: #0078d7;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    a.button:hover { background-color: #005fa3; transform: scale(1.03); }
+
+    .gallery {
+      display:flex;
+      justify-content:center;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .gallery img { border-radius:12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+
+    hr { margin:25px auto; width:50%; height:1.5px; background:#ccc; border:none; }
+
+    video { width:60%; max-width:400px; margin:30px auto; border-radius:10px; display:block; }
+
+    footer {
+      background-color:#f0f0f0;
+      padding:20px 0;
+      border-radius:10px;
+      margin-top:40px;
+    }
+    footer a {
+      text-decoration:none;
+      color:#fff;
+      background:#0078d7;
+      padding:10px 25px;
+      border-radius:8px;
+    }
+    footer a:hover { background:#005fa3; }
+
+    @media (max-width:600px) {
+      img, video { width:90% !important; }
+      .gallery { flex-direction:column; align-items:center; }
+      p { width: 94%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- iPhone 17 Pro -->
+  <h1 class="reveal">iPhone 17 Pro</h1>
+
+  <!-- الوصف اللي طلبته (فوق الصورة) -->
+  <p class="reveal">
+    The iPhone 17 Pro is Apple’s next-generation flagship smartphone, designed to push the limits of innovation and performance. It features a sleek, lightweight titanium body and the powerful A19 Pro chip for faster processing and improved energy efficiency. The advanced camera system offers stunning detail and clarity, even in low light, while the ProMotion display delivers ultra-smooth visuals. With enhanced AI features, longer battery life, and the latest iOS, the iPhone 17 Pro sets a new standard for premium smartphones.
+  </p>
+
+  <!-- الصورة — تأكد من الامتداد في حالتك (.webp أو .png أو .jpg) -->
+  <a href="iphone17pro.html">
+    <img class="reveal" src="images/-1x-1.webp" alt="iPhone 17 Pro" width="400">
+  </a>
+
+  <a class="button reveal" href="iphone17pro.html">More Details</a>
+
+  <!-- iPhone 13 Pro Max -->
+  <h1 class="reveal">iPhone 13 Pro Max</h1>
+
+  <p class="reveal">
+    The iPhone 13 Pro Max combines exceptional performance with elegant design. Powered by the A15 Bionic chip, it delivers incredible speed and energy efficiency. Its triple-camera system captures breathtaking photos, while the Super Retina XDR display provides immersive clarity and vibrant color.
+  </p>
+
+  <img class="reveal" src="images/smartphone-7169689_1280.jpg" alt="iPhone 13 Pro Max" width="300">
+
+  <hr> 
+
+ 
+  <img class="reveal" src="images/smartphone-7169689_1280.jpg" alt="iPhone 13 Pro Max" width="300">
+  
+   <hr>
+   
+   
+ <img class="reveal" src="images/smartphone-7169689_1280.jpg" alt="iPhone 13 Pro Max" width="300">
+
+  
+   
+  
+
+
+
+  <div class="gallery reveal">
+    <img src="images/ubeyonroad-5qXW-PRWgzY-unsplash.jpg" width="300" alt="">
+    <img src="images/temp_image_1761406998_0.jpg" width="300" alt="">
+    <img src="images/apple_iphone_17_pro_copper_color_leak.jpg" width="300" alt="">
+  </div>
+
+  <p><a class="button reveal" href="https://www.apple.com/iphone/" target="_blank">Visit Apple Website</a></p>
+
+  <h1 class="reveal">iPhone 17 Pro - Specifications</h1>
+  <ul class="reveal">
+    <li>Color: Orange</li>
+    <li>Price: $1099</li>
+    <li>Storage: 256GB / 512GB / 1TB</li>
+    <li>Display: 6.9-inch ProMotion OLED</li>
+  </ul>
+
+  <h1 class="reveal">iPhone 17 Pro - Details</h1>
+  <ol class="reveal">
+    <li>Color: Orange</li>
+    <li>Price: $1099</li>
+    <li>Storage: 256GB / 512GB / 1TB</li>
+    <li>Display: 6.9-inch ProMotion OLED</li>
+  </ol>
+
+  <video class="reveal" controls muted loop>
+    <source src="14504025_2160_3840_25fps (4).mp4" type="video/mp4">
+  </video>
+
+  <!-- Footer: ملاحظة: لا تضع class="reveal" هنا لأننا نريد ظهوره دائماً -->
+  <footer>
+    <a href="index.html">⬅ Back to Home</a>
+  </footer>
+
+<script>
+  // Scroll reveal بسيط
+  const reveals = document.querySelectorAll(".reveal");
+  function revealOnScroll() {
+    for(let i=0;i<reveals.length;i++){
+      const el = reveals[i];
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 100){
+        el.classList.add("visible");
+      }
+    }
+  }
+  window.addEventListener("scroll", revealOnScroll);
+  window.addEventListener("load", revealOnScroll);
+</script>
+
+</body>
+</html>
